@@ -23,7 +23,7 @@ jobs:
         with: { python-version: "3.11" }
       - run: pip install -r requirements.txt pyinstaller
         working-directory: UsbCam/windows
-      - run: pyinstaller --onefile --name UsbCam usbcam_pc.py
+      - run: pyinstaller --onefile --collect-all pyvirtualcam --name UsbCam usbcam_pc.py
         working-directory: UsbCam/windows
       - shell: pwsh
         working-directory: UsbCam/windows
